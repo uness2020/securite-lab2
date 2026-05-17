@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvSecurityTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Démonstration de Sécurité UX"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:contentDescription="Titre de la page de démonstration de sécurité"/>
+
+    <TextView
+        android:id="@+id/tvSecurityStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="État de sécurité"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSecurityTitle"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switchSecureFlag"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Activer FLAG_SECURE"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSecurityStatus"
+        app:layout_constraintStart_toStartOf="parent"
+        android:contentDescription="Activer ou désactiver la protection contre les captures d'écran"/>
+
+    <TextView
+        android:id="@+id/tvOverlayTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Protection contre TapJacking"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/switchSecureFlag"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <Button
+        android:id="@+id/btnCheckOverlays"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vérifier les permissions d'overlay"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvOverlayTitle"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <Button
+        android:id="@+id/btnOpenSettings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ouvrir les paramètres d'overlay"
+        app:layout_constraintTop_toBottomOf="@id/btnCheckOverlays"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvTalkbackTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Protection contre TalkBack"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/btnOpenSettings"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvSensitiveData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Données sensibles: 1234-5678-9012-3456"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTalkbackTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        android:importantForAccessibility="no"/>
+
+    <Button
+        android:id="@+id/btnSimulateTalkback"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simuler le focus TalkBack"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSensitiveData"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Retour"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/btnSimulateTalkback"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
